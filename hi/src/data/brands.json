@@ -1,0 +1,22 @@
+[
+  { "id": "samsung", "name": "Samsung", "logo": "https://via.placeholder.com/100?text=Samsung" },
+  { "id": "apple", "name": "Apple", "logo": "https://via.placeholder.com/100?text=Apple" },
+  { "id": "xiaomi", "name": "Xiaomi", "logo": "https://via.placeholder.com/100?text=Xiaomi" },
+  { "id": "oppo", "name": "OPPO", "logo": "https://via.placeholder.com/100?text=OPPO" },
+  { "id": "vivo", "name": "Vivo", "logo": "https://via.placeholder.com/100?text=Vivo" },
+  { "id": "infinix", "name": "Infinix", "logo": "https://via.placeholder.com/100?text=Infinix" },
+  { "id": "realme", "name": "Realme", "logo": "https://via.placeholder.com/100?text=Realme" },
+  { "id": "tecno", "name": "TECNO", "logo": "https://via.placeholder.com/100?text=TECNO" },
+  { "id": "nokia", "name": "Nokia", "logo": "https://via.placeholder.com/100?text=Nokia" },
+  { "id": "huawei", "name": "Huawei", "logo": "https://via.placeholder.com/100?text=Huawei" },
+  { "id": "oneplus", "name": "OnePlus", "logo": "https://via.placeholder.com/100?text=OnePlus" },
+  { "id": "honor", "name": "Honor", "logo": "https://via.placeholder.com/100?text=Honor" },
+  { "id": "motorola", "name": "Motorola", "logo": "https://via.placeholder.com/100?text=Motorola" },
+  { "id": "sony", "name": "Sony", "logo": "https://via.placeholder.com/100?text=Sony" },
+  { "id": "nothing", "name": "Nothing", "logo": "https://via.placeholder.com/100?text=Nothing" },
+  { "id": "asus", "name": "ASUS", "logo": "https://via.placeholder.com/100?text=ASUS" },
+  { "id": "lg", "name": "LG", "logo": "https://via.placeholder.com/100?text=LG" },
+  { "id": "google", "name": "Google", "logo": "https://via.placeholder.com/100?text=Google" },
+  { "id": "itel", "name": "itel", "logo": "https://via.placeholder.com/100?text=itel" },
+  { "id": "qmobile", "name": "QMobile", "logo": "https://via.placeholder.com/100?text=QMobile" }
+]

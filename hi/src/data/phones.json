@@ -1,0 +1,293 @@
+[
+  {
+    "id": "samsung-galaxy-s23",
+    "brandId": "samsung",
+    "name": "Samsung Galaxy S23",
+    "price": 254000,
+    "images": ["https://via.placeholder.com/400x500?text=Galaxy+S23"],
+    "specs": {
+      "display": "6.1-inch Dynamic AMOLED 2X",
+      "processor": "Snapdragon 8 Gen 2",
+      "ram": "8GB",
+      "storage": "256GB",
+      "battery": "3900 mAh",
+      "camera": "50MP + 12MP + 10MP",
+      "os": "Android 13"
+    },
+    "pros": ["Compact size", "Great camera", "Fast performance", "Beautiful display"],
+    "cons": ["Battery life could be better", "Expensive"],
+    "faqs": [
+      { "question": "Does it support 5G?", "answer": "Yes, it supports 5G connectivity" },
+      { "question": "Is it water resistant?", "answer": "Yes, IP68 water resistance" },
+      { "question": "What is the display refresh rate?", "answer": "120Hz AMOLED display" }
+    ],
+    "ptaTax": 50000,
+    "stores": [
+      { "name": "Daraz", "price": 249000, "url": "#" },
+      { "name": "PriceOye", "price": 252000, "url": "#" },
+      { "name": "HomeShopping", "price": 255000, "url": "#" }
+    ]
+  },
+  {
+    "id": "iphone-15",
+    "brandId": "apple",
+    "name": "iPhone 15",
+    "price": 299000,
+    "images": ["https://via.placeholder.com/400x500?text=iPhone+15"],
+    "specs": {
+      "display": "6.1-inch Super Retina XDR",
+      "processor": "A17 Pro",
+      "ram": "6GB",
+      "storage": "512GB",
+      "battery": "3582 mAh",
+      "camera": "48MP + 12MP",
+      "os": "iOS 17"
+    },
+    "pros": ["Excellent camera", "Strong performance", "Great ecosystem", "Premium build"],
+    "cons": ["Expensive", "No USB-C yet"],
+    "faqs": [
+      { "question": "Is it compatible with iPhone chargers?", "answer": "Yes, uses USB-C" },
+      { "question": "Does it have a notch?", "answer": "No, it has Dynamic Island" }
+    ],
+    "ptaTax": 60000,
+    "stores": [
+      { "name": "Daraz", "price": 295000, "url": "#" },
+      { "name": "Apple Store", "price": 299000, "url": "#" }
+    ]
+  },
+  {
+    "id": "xiaomi-13",
+    "brandId": "xiaomi",
+    "name": "Xiaomi 13",
+    "price": 189000,
+    "images": ["https://via.placeholder.com/400x500?text=Xiaomi+13"],
+    "specs": {
+      "display": "6.36-inch AMOLED",
+      "processor": "Snapdragon 8 Gen 2",
+      "ram": "12GB",
+      "storage": "512GB",
+      "battery": "4500 mAh",
+      "camera": "50MP + 50MP + 12MP",
+      "os": "Android 13"
+    },
+    "pros": ["Great value", "Powerful processor", "High refresh rate", "Good battery"],
+    "cons": ["MIUI customization", "Limited availability"],
+    "faqs": [
+      { "question": "What is the charging speed?", "answer": "67W fast charging" },
+      { "question": "Does it have expandable storage?", "answer": "No microSD slot" }
+    ],
+    "ptaTax": 38000,
+    "stores": [
+      { "name": "Daraz", "price": 185000, "url": "#" },
+      { "name": "PriceOye", "price": 188000, "url": "#" }
+    ]
+  },
+  {
+    "id": "oppo-a77",
+    "brandId": "oppo",
+    "name": "OPPO A77",
+    "price": 45000,
+    "images": ["https://via.placeholder.com/400x500?text=OPPO+A77"],
+    "specs": {
+      "display": "6.52-inch LCD",
+      "processor": "MediaTek Helio G99",
+      "ram": "8GB",
+      "storage": "256GB",
+      "battery": "5000 mAh",
+      "camera": "50MP + 2MP",
+      "os": "ColorOS 12"
+    },
+    "pros": ["Budget friendly", "Good battery life", "Large display"],
+    "cons": ["Slow processor", "Basic camera"],
+    "faqs": [
+      { "question": "Is it good for gaming?", "answer": "Suitable for light gaming" },
+      { "question": "How long is the battery?", "answer": "Up to 2 days of usage" }
+    ],
+    "ptaTax": 9000,
+    "stores": [
+      { "name": "Daraz", "price": 43000, "url": "#" },
+      { "name": "PriceOye", "price": 44500, "url": "#" }
+    ]
+  },
+  {
+    "id": "vivo-x90",
+    "brandId": "vivo",
+    "name": "Vivo X90",
+    "price": 229000,
+    "images": ["https://via.placeholder.com/400x500?text=Vivo+X90"],
+    "specs": {
+      "display": "6.78-inch AMOLED",
+      "processor": "Snapdragon 8 Gen 2",
+      "ram": "12GB",
+      "storage": "512GB",
+      "battery": "4810 mAh",
+      "camera": "50MP + 12MP + 12MP",
+      "os": "FunTouchOS"
+    },
+    "pros": ["Excellent camera", "High refresh rate", "Premium design"],
+    "cons": ["Expensive", "Heavy"],
+    "faqs": [
+      { "question": "What is the camera zoom?", "answer": "Up to 100x digital zoom" },
+      { "question": "Is it IP rated?", "answer": "IP68 rating" }
+    ],
+    "ptaTax": 48000,
+    "stores": [
+      { "name": "Daraz", "price": 225000, "url": "#" },
+      { "name": "PriceOye", "price": 228000, "url": "#" }
+    ]
+  },
+  {
+    "id": "infinix-hot-30",
+    "brandId": "infinix",
+    "name": "Infinix Hot 30",
+    "price": 32000,
+    "images": ["https://via.placeholder.com/400x500?text=Infinix+Hot+30"],
+    "specs": {
+      "display": "6.5-inch LCD",
+      "processor": "MediaTek Helio G88",
+      "ram": "4GB",
+      "storage": "128GB",
+      "battery": "6000 mAh",
+      "camera": "13MP + 2MP",
+      "os": "XOS 12"
+    },
+    "pros": ["Very cheap", "Huge battery", "Good display"],
+    "cons": ["Slow performance", "Basic specs"],
+    "faqs": [
+      { "question": "Can it run modern games?", "answer": "Basic games only" }
+    ],
+    "ptaTax": 6500,
+    "stores": [
+      { "name": "Daraz", "price": 30000, "url": "#" },
+      { "name": "PriceOye", "price": 31500, "url": "#" }
+    ]
+  },
+  {
+    "id": "realme-11-pro",
+    "brandId": "realme",
+    "name": "Realme 11 Pro",
+    "price": 69000,
+    "images": ["https://via.placeholder.com/400x500?text=Realme+11+Pro"],
+    "specs": {
+      "display": "6.7-inch AMOLED",
+      "processor": "Snapdragon 7 Gen 1",
+      "ram": "12GB",
+      "storage": "512GB",
+      "battery": "5000 mAh",
+      "camera": "50MP + 8MP + 2MP",
+      "os": "Realme UI 4"
+    },
+    "pros": ["Fast charging", "Clean UI", "Good price"],
+    "cons": ["Average camera"],
+    "faqs": [
+      { "question": "What is the charging speed?", "answer": "100W fast charging" }
+    ],
+    "ptaTax": 14000,
+    "stores": [
+      { "name": "Daraz", "price": 67000, "url": "#" },
+      { "name": "PriceOye", "price": 68500, "url": "#" }
+    ]
+  },
+  {
+    "id": "tecno-camon-20",
+    "brandId": "tecno",
+    "name": "TECNO Camon 20",
+    "price": 55000,
+    "images": ["https://via.placeholder.com/400x500?text=TECNO+Camon+20"],
+    "specs": {
+      "display": "6.7-inch AMOLED",
+      "processor": "MediaTek Helio G99",
+      "ram": "8GB",
+      "storage": "256GB",
+      "battery": "5000 mAh",
+      "camera": "50MP + 2MP + 2MP",
+      "os": "HiOS 13"
+    },
+    "pros": ["Budget AMOLED", "Good camera", "Long battery"],
+    "cons": ["Slow processor"],
+    "faqs": [
+      { "question": "Is the display good?", "answer": "Yes, AMOLED with 120Hz" }
+    ],
+    "ptaTax": 11000,
+    "stores": [
+      { "name": "Daraz", "price": 53000, "url": "#" },
+      { "name": "PriceOye", "price": 54000, "url": "#" }
+    ]
+  },
+  {
+    "id": "oneplus-12",
+    "brandId": "oneplus",
+    "name": "OnePlus 12",
+    "price": 189000,
+    "images": ["https://via.placeholder.com/400x500?text=OnePlus+12"],
+    "specs": {
+      "display": "6.7-inch AMOLED",
+      "processor": "Snapdragon 8 Gen 3",
+      "ram": "16GB",
+      "storage": "512GB",
+      "battery": "5400 mAh",
+      "camera": "50MP + 26MP + 48MP",
+      "os": "OxygenOS"
+    },
+    "pros": ["Excellent performance", "Fast charging", "Clean software"],
+    "cons": ["Limited in Pakistan", "Expensive"],
+    "faqs": [
+      { "question": "What is the refresh rate?", "answer": "120Hz LTPO AMOLED" }
+    ],
+    "ptaTax": 38000,
+    "stores": [
+      { "name": "Daraz", "price": 185000, "url": "#" }
+    ]
+  },
+  {
+    "id": "samsung-a54",
+    "brandId": "samsung",
+    "name": "Samsung Galaxy A54",
+    "price": 89000,
+    "images": ["https://via.placeholder.com/400x500?text=Samsung+A54"],
+    "specs": {
+      "display": "6.4-inch AMOLED",
+      "processor": "Exynos 1280",
+      "ram": "8GB",
+      "storage": "256GB",
+      "battery": "5000 mAh",
+      "camera": "50MP + 12MP + 5MP + 5MP",
+      "os": "Android 13"
+    },
+    "pros": ["Good display", "Great cameras", "Value for money"],
+    "cons": ["Moderate processor"],
+    "faqs": [
+      { "question": "Is it worth it?", "answer": "Yes, great mid-range option" }
+    ],
+    "ptaTax": 18000,
+    "stores": [
+      { "name": "Daraz", "price": 87000, "url": "#" },
+      { "name": "PriceOye", "price": 88000, "url": "#" }
+    ]
+  },
+  {
+    "id": "nothing-phone-1",
+    "brandId": "nothing",
+    "name": "Nothing Phone (1)",
+    "price": 99000,
+    "images": ["https://via.placeholder.com/400x500?text=Nothing+Phone"],
+    "specs": {
+      "display": "6.55-inch OLED",
+      "processor": "Snapdragon 778+",
+      "ram": "12GB",
+      "storage": "512GB",
+      "battery": "4500 mAh",
+      "camera": "50MP + 50MP",
+      "os": "Nothing OS"
+    },
+    "pros": ["Unique design", "Clean UI", "Good value"],
+    "cons": ["Limited availability"],
+    "faqs": [
+      { "question": "Is it available in Pakistan?", "answer": "Limited availability" }
+    ],
+    "ptaTax": 20000,
+    "stores": [
+      { "name": "PriceOye", "price": 97000, "url": "#" }
+    ]
+  }
+]
